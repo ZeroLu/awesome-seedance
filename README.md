@@ -739,6 +739,8 @@ https://github.com/user-attachments/assets/99f1d923-b995-4bc7-ac6a-5fcf491ea7cd
 - [Seedance API Documentation](https://www.jianying.com/) - Integrate **Seedance AI** into your own workflow
 - [ByteDance Jianying Official Site](https://www.jianying.com/) - Platform and tools
 - [twitterxz.com](https://twitterxz.com/) - Twitter video downloader
+- [Dousha](https://doushahelp.win) - Pay-as-you-go Seedance 2.5 & 2.0 API gateway (from ~$0.055/s at 720p, non-expiring credits, zero media retention; [live pricing](https://doushahelp.win/pricing))
+
 
 
 ## 9. Contributing
