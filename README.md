@@ -227,6 +227,31 @@ https://github.com/user-attachments/assets/8f0ca34c-183a-44c5-b5a8-7b5685557b92
 
 *Source: Replicate Blog - [How to make remarkable videos with Seedance 2.0](https://replicate.com/blog/seedance-2)*
 
+
+### 1.7. Tokyo Midnight 3-Beat Anamorphic Single-Take (15s)
+*Unbroken 15-second 35mm anamorphic steadicam track using a chronological 3-beat timeline and layered native spatial foley.*
+
+**Prompt:**
+```text
+Style: 35mm Anamorphic Cinema, Nocturnal Tokyo Rain, Unbroken Single-Take Steadicam.
+Duration: 15s.
+
+[00-05s] Beat 1 — Alley Entry (Tracking Shot).
+Continuous 35mm anamorphic tracking shot following a lone traveler with a translucent umbrella through a rain-drenched Tokyo back alley at night. Vermilion and teal neon signs reflect on wet asphalt; gentle steam rises from street grates.
+
+[05-10s] Beat 2 — Ramen Stall Pass (Smooth Glide).
+The camera glides past a warmly lit, steaming curbside ramen stall, contrasting tungsten interior light against cool cyan reflections and rippling puddles on the pavement.
+
+[10-15s] Beat 3 — Elevated Train Reveal (Slow Tilt Up).
+The alley opens beneath an iron overpass as an elevated commuter train glides smoothly through the falling rain, headlights sweeping across the mist.
+
+Audio Cues: Layered native spatial rain tapping on the translucent umbrella, soft ramen stall steam, and the rhythmic rumble of the passing commuter train.
+```
+
+**Rendered Output (15s MP4):** https://seedanceai.tv/showcase/seedance-25-cinema.mp4
+
+*Source: SeedanceAI.tv - [6-Beat Director Prompt Guide](https://seedanceai.tv/seedance-prompts)*
+
 ---
 
 ## 2. Advertising & Commercial Branding
