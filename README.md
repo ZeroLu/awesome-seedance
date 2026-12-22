@@ -549,6 +549,26 @@ https://github.com/user-attachments/assets/b5e2cc4c-9025-497e-a81c-3189d97b274b
 
 *Source: BOOTOSHI ([@KingBootoshi](https://x.com/KingBootoshi)) - [Post](https://x.com/KingBootoshi/status/2021349878232907790?s=20)*
 
+### 5.8. 15s Continuous Theatrical Christmas Anime Sequence (Multi-Beat Timestamped I2V)
+*Demonstrates single-pass 15-second character & lighting continuity in Seedance 2.5 using integer timestamp beats (`[0-4s]`, `[4-10s]`, `[10-15s]`) and synchronized native audio.*
+
+**Prompt:**
+```text
+[Art Style & Character Lock: @Image1 defines the exact CoMix Wave / Makoto Shinkai theatrical 2D anime style, high-contrast dim indigo-and-amber lighting, interior counter layout, and the exact young female clerk in cream knit sweater and dark forest-green apron.]
+
+[0-4s] Slow gentle push-in across the quiet shadowed counter. Outside the tall glass sliding doors, luminous snowflakes drift slowly through midnight sapphire air. Inside, the clerk pauses wiping her mug, lets out one quiet weary breath, and gazes out into the empty snowy street.
+Audio: Hushed muffled winter snowfall outside, quiet warm room hum, one delicate lonely solo music-box piano note starting softly.
+
+[4-10s] The right-hand glass door panel glides smoothly open to the right with a soft bell chime while the Christmas wreath stays cleanly mounted on the stationary left glass panel. A kind elderly man with a neat silver-white beard in a snow-dusted worn burgundy wool overcoat steps up to the counter and gently sets down a steaming cup of hot cocoa and a small folded cream note.
+Audio: Soft entrance chime, gentle rush of cold winter wind, soft tap of the cup on wood, tender anime piano swelling gently.
+
+[10-15s] Medium close-up as the elderly man meets her startled eyes with one deeply warm smile and gentle chuckle, then turns and walks back out through the sliding glass doors into the blowing snow. The clerk hurries around the counter toward the door.
+Audio: Soft door chime closing behind him, rising delicate anime strings blending with piano, zero spoken dialogue.
+
+Constraints: Strictly maintain 2D hand-painted theatrical anime shading and deep shadow falloff throughout all 15 seconds, zero switch to 3D CGI.
+```
+*Source: Filmhouse ([@filmhouse_jd](https://x.com/filmhouse_jd)) - [Video Post](https://x.com/filmhouse_jd/status/2135352061751681228)*
+
 ---
 
 ## 6. Short-form Drama & Web Series
@@ -733,6 +753,7 @@ https://github.com/user-attachments/assets/99f1d923-b995-4bc7-ac6a-5fcf491ea7cd
 - [Seedance API Documentation](https://www.jianying.com/) - Integrate **Seedance AI** into your own workflow
 - [ByteDance Jianying Official Site](https://www.jianying.com/) - Platform and tools
 - [twitterxz.com](https://twitterxz.com/) - Twitter video downloader
+- [Filmhouse Seedance 2.5 OpenAI-Compatible API & MCP](https://filmhouse.video/developers) - Pay-per-second Seedance 2.5 API ($0.065/s 480p, $0.16/s 720p, $0.26/s 1080p) and hosted MCP endpoint with `$0.50` free on first key
 
 
 ## 9. Contributing
