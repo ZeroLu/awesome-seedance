@@ -733,6 +733,7 @@ https://github.com/user-attachments/assets/99f1d923-b995-4bc7-ac6a-5fcf491ea7cd
 - [Seedance API Documentation](https://www.jianying.com/) - Integrate **Seedance AI** into your own workflow
 - [ByteDance Jianying Official Site](https://www.jianying.com/) - Platform and tools
 - [twitterxz.com](https://twitterxz.com/) - Twitter video downloader
+- [aivd.ai Seedance 2.6 Guide & Cost Calculator](https://aivd.ai/models/seedance-2-6) - Live per-second credit/USD cost breakdown and pay-as-you-go multi-model studio for Seedance 2.6 (4K + native audio), Kling 4.5, and Veo 3.1
 
 
 ## 9. Contributing
