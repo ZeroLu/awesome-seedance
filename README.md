@@ -732,6 +732,7 @@ https://github.com/user-attachments/assets/99f1d923-b995-4bc7-ac6a-5fcf491ea7cd
 - [Seedance 2.0 How to Use Guide](https://xyq.jianying.com/) - Learn how to master AI video generation
 - [Seedance API Documentation](https://www.jianying.com/) - Integrate **Seedance AI** into your own workflow
 - [ByteDance Jianying Official Site](https://www.jianying.com/) - Platform and tools
+- [GenMagic Seedance 2.0 & 2.5 Pay-As-You-Go](https://genmagic.co/pay-as-you-go/seedance) - Run Seedance 2.0 & 2.5 per clip in browser or via OpenAI-compatible API & MCP server with no monthly subscription ($5 non-expiring top-ups, live per-second pricing).
 - [twitterxz.com](https://twitterxz.com/) - Twitter video downloader
 
 
