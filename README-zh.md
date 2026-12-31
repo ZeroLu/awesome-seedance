@@ -794,6 +794,7 @@ https://github.com/user-attachments/assets/99f1d923-b995-4bc7-ac6a-5fcf491ea7cd
 - [Seedance 官网](https://seedance.bytebase.com/)
 - [即梦 App 下载](https://www.doubao.com/)
 - [字节跳动 AI 视频生成文档](https://www.volcengine.com/docs/6791/1347778)
+- [FariVideo Seedance 工作台](https://farivideo.com/zh-CN/models/seedance) - 支持 Seedance 2.5/2.6 多镜头定时分镜、节点画布 `@Image1` 角色一致性锁定与单镜局部重拍
 
 ---
 
