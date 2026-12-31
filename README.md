@@ -732,6 +732,7 @@ https://github.com/user-attachments/assets/99f1d923-b995-4bc7-ac6a-5fcf491ea7cd
 - [Seedance 2.0 How to Use Guide](https://xyq.jianying.com/) - Learn how to master AI video generation
 - [Seedance API Documentation](https://www.jianying.com/) - Integrate **Seedance AI** into your own workflow
 - [ByteDance Jianying Official Site](https://www.jianying.com/) - Platform and tools
+- [FariVideo Seedance 2.6 Studio](https://farivideo.com/en/models/seedance) - Multi-shot Seedance 2.5 & 2.6 storyboard and node-canvas studio with `@Image1` character locking and single-shot retakes
 - [twitterxz.com](https://twitterxz.com/) - Twitter video downloader
 
 
