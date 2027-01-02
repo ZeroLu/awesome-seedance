@@ -732,6 +732,7 @@ https://github.com/user-attachments/assets/99f1d923-b995-4bc7-ac6a-5fcf491ea7cd
 - [Seedance 2.0 How to Use Guide](https://xyq.jianying.com/) - Learn how to master AI video generation
 - [Seedance API Documentation](https://www.jianying.com/) - Integrate **Seedance AI** into your own workflow
 - [ByteDance Jianying Official Site](https://www.jianying.com/) - Platform and tools
+- [aivd.ai — Pay-Per-Clip Seedance 2.5 & 2.6 Studio + Cost Calculator](https://aivd.ai/seedance-pricing?utm_source=github&utm_medium=awesome_seedance&utm_campaign=backlinks) - Run Seedance 2.5/2.6 alongside Veo 3.1 & Kling 4.5 on pay-as-you-go credits (no monthly subscription) with a free video cost calculator
 - [twitterxz.com](https://twitterxz.com/) - Twitter video downloader
 
 
